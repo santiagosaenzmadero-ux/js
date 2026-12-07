@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag Donut</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍩 Drag Donut</h1>
+        <p>Las mejores donas de la ciudad</p>
+    </header>
+
+    <main>
+        <h2>Nuestros productos</h2>
+
+        <section id="productos">
+            <div class="producto">
+                <h3>Dona de chocolate</h3>
+                <p>Precio: $1500</p>
+                <button onclick="comprar('Dona de chocolate', 1500)">
+                    Comprar
+                </button>
+            </div>
+
+            <div class="producto">
+                <h3>Dona de frutilla</h3>
+                <p>Precio: $1800</p>
+                <button onclick="comprar('Dona de frutilla', 1800)">
+                    Comprar
+                </button>
+            </div>
+
+            <div class="producto">
+                <h3>Dona de vainilla</h3>
+                <p>Precio: $1200</p>
+                <button onclick="comprar('Dona de vainilla', 1200)">
+                    Comprar
+                </button>
+            </div>
+        </section>
+
+        <h2>Carrito de compras</h2>
+
+        <p id="mensaje">Todavía no compraste ningún producto.</p>
+
+        <ul id="carrito"></ul>
+
+        <h3 id="total">Total: $0</h3>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
